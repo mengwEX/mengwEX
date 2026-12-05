@@ -18,4 +18,4 @@ The work is part of my pursuit of AGI. Behind it is a more personal question abo
 
 ## Experience
 
-**NetEase** (Jun 2026–present) · **Cheetah Mobile** (Oct 2025–May 2026) · **Huawei Consumer Cloud** (Aug 2024–Oct 2025)
+**NetEase** (Jun 2026–present) · **Cheetah Mobile** (Oct 2025–May 2026) · **Huawei** (Consumer Cloud Services, Aug 2024–Oct 2025)
