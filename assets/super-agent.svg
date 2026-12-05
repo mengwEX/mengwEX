@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190">
+  <title>Super Agent</title>
+  <desc>Three connected nodes form a feedback loop.</desc>
+  <defs>
+    <linearGradient id="bg" x2="100%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101827"/><stop offset="1" stop-color="#17273A"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#A9BECC" opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="190" rx="16" fill="url(#bg)"/>
+  <rect x="596" y="18" width="330" height="154" fill="url(#dots)"/>
+  <g fill="none" stroke-width="1.5">
+    <path d="M646 95h109l72-53m-72 53 72 53h40q28 0 28-28V70q0-28-28-28h-40" stroke="#8EB9BD" opacity=".76"/>
+    <path d="M646 95v34q0 19 19 19h162" stroke="#8197AC" stroke-dasharray="4 5" opacity=".64"/>
+  </g>
+  <g fill="#142437" stroke="#A7DDD1" stroke-width="2">
+    <circle cx="646" cy="95" r="6"/><circle cx="755" cy="95" r="7"/><circle cx="827" cy="42" r="6"/><circle cx="827" cy="148" r="6"/>
+  </g>
+  <circle cx="755" cy="95" r="2.5" fill="#A7DDD1"/>
+  <text x="44" y="49" font-family="monospace" font-size="14" letter-spacing="3" fill="#A7DDD1">MENG WANG</text>
+  <text x="42" y="106" font-family="sans-serif" font-weight="600" font-size="48" fill="#F3F7F9">Super Agent</text>
+  <text x="44" y="146" font-family="sans-serif" font-size="20" fill="#B8C8D5">Memory, initiative, and self-evolution</text>
+</svg>
