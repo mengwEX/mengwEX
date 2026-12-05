@@ -10,7 +10,11 @@ I’m building agent runtimes that give agents control over their own memory, se
 - **Initiative.** How can it decide when to act, when to wait, and when to ask? What changes when its actions affect the physical world?
 - **Self-evolution.** How can an agent revise its own strategies from experience, and how do we tell whether it has actually improved?
 
-These questions are my starting point for pursuing AGI and exploring what digital life could become.
+## Long-term vision
+
+I’m building Super Agent as a runtime for long-lived embodied agents: agents that manage their own memory and lifecycle, take initiative, and learn from the consequences of their actions. My long-term goal is for this runtime to power general-purpose humanoid robots.
+
+The work is part of my pursuit of AGI. Behind it is a more personal question about digital life: could a mind persist beyond its biological body?
 
 ## Experience
 
